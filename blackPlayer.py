@@ -1,9 +1,10 @@
-import youtube_dl
+import yt_dlp as youtube_dl
 import os
 
-os.add_dll_directory(
-    r"C:\VLC"
-)  # You need to install VLCx86 and ffmpeg in "C:" for start this script
+if os.name == "nt":
+    os.add_dll_directory(
+        r"C:\VLC"
+    )  # You need to install VLCx86 and ffmpeg in "C:" for start this script
 import vlc
 from threading import Thread
 import time
