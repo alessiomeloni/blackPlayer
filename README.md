@@ -4,7 +4,7 @@
 
 It runs in the terminal, downloads the audio from a link, shuffles your playlist and insults you if you press the wrong key.
 
-The menu is rude. I was a teenager, and I thought that this was good user experience.
+The menu is rude. At the time, I thought that this was good user experience.
 
 ## Try it
 
@@ -20,11 +20,11 @@ uv run --no-project --python 3.11 --with-requirements requirements.txt blackPlay
 - The `C:\VLC` path applies only on Windows, so other systems can join the party.
 - I added `requirements.txt`.
 
-The first commit is the code as I wrote it, without keys and personal data. The second commit is the small push that it needed to start again.
+The first commit is the code as I wrote it. The second commit is the small push that it needed to start again.
 
 ## Vintage code, handle with care
 
-I wrote this in 2020, when I was a kid with a lot of enthusiasm and very little experience.
+I wrote this in 2020, with a lot of enthusiasm, some experience and still a lot to learn.
 No AI, no autocomplete that thinks for you: only me, a search engine and too many `print()`.
 
 It is not perfect. There are strange names, brave decisions and comments that I would not write today.
